@@ -1,7 +1,7 @@
 <div align="center">
 
 <p>
-  <img src="https://viscount-inzm9sse.manus.space/api/v1/counter/quincunx33.svg?v=8d19eae" alt="Live GitHub profile views"/>
+  <img src="https://viscount-inzm9sse.manus.space/api/v1/counter/quincunx33.svg?v=8d19eae" alt="Live GitHub profile views" width="300" />
 </p>
 
 <img src="./hero.svg?v=20261201205645" alt="Hi, I am Tasfiya Tabassum — Full-Stack Developer" width="100%"/>
